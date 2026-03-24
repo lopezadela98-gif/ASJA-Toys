@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>ASJA Juguetes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff6f9;
+      color: #333;
+    }
+    header {
+      background-color: #ffb6c1;
+      padding: 20px;
+      text-align: center;
+      color: white;
+    }
+    nav {
+      background-color: #ffc0cb;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px;
+    }
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    footer {
+      background-color: #ffb6c1;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>ASJA Juguetes</h1>
+  <p>Abrazos que duran para siempre 🧸</p>
+</header>
+
+<nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#productos">Productos</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="inicio">
+  <h2>Bienvenidos</h2>
+  <p>Peluches tiernos y personalizados para cada ocasión especial.</p>
+</section>
+
+<section id="productos">
+  <h2>Nuestros Peluches</h2>
+  <div class="productos">
+    <div class="card">
+      <img src="https://via.placeholder.com/200" alt="Peluche oso">
+      <h3>Osito Clásico</h3>
+      <p>S/ 35</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/200" alt="Peluche conejo">
+      <h3>Conejito Dulce</h3>
+      <p>S/ 40</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/200" alt="Peluche unicornio">
+      <h3>Unicornio Mágico</h3>
+      <p>S/ 50</p>
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <h2>Contáctanos</h2>
+  <p>📱 WhatsApp: 999 999 999</p>
+  <p>📧 Email: asja@gmail.com</p>
+</section>
+
+<footer>
+  <p>© 2026 ASJA Juguetes</p>
+</footer>
+
+</body>
+</html>
